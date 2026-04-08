@@ -1,0 +1,5 @@
+pickup_id,customer_id,worker_id,status,customer_lat,customer_lng,scheduled_date,time_slot,total_kg,total_points,collector_name,collector_phone
+1,customer1,worker1,accepted,28.6139,77.2090,2026-02-07,10:00-12:00,5,50,John Doe,+911234567890
+
+worker_id,pickup_id,lat,lng,updated_at
+worker1,1,28.6140,77.2091,2026-02-06T12:00:00Z
